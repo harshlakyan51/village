@@ -1,0 +1,254 @@
+.ward-modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(15, 23, 42, 0.45);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 1000;
+
+  padding: 20px;
+}
+
+.add-ward-modal {
+  width: 100%;
+  max-width: 500px;
+
+  background: #ffffff;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 20px 50px rgba(15, 23, 42, 0.18);
+
+  overflow: hidden;
+}
+
+
+/* HEADER */
+
+.ward-modal-header {
+  display: flex;
+
+  align-items: flex-start;
+  justify-content: space-between;
+
+  padding: 22px 24px;
+
+  border-bottom: 1px solid #edf0f4;
+}
+
+.ward-modal-header h2 {
+  margin: 0;
+
+  font-size: 21px;
+
+  color: #0f172a;
+}
+
+.ward-modal-header p {
+  margin: 5px 0 0;
+
+  font-size: 14px;
+
+  color: #64748b;
+}
+
+.ward-modal-close {
+  width: 36px;
+  height: 36px;
+
+  border: none;
+
+  background: transparent;
+
+  border-radius: 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #64748b;
+
+  font-size: 20px;
+
+  cursor: pointer;
+}
+
+.ward-modal-close:hover {
+  background: #f1f5f9;
+}
+
+
+/* FORM */
+
+.add-ward-modal form {
+  padding: 24px;
+}
+
+.ward-form-group {
+  margin-bottom: 18px;
+}
+
+.ward-form-group label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  color: #334155;
+}
+
+.ward-form-group label span {
+  color: #dc2626;
+}
+
+.ward-form-group input,
+.ward-form-group textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d9dee7;
+
+  border-radius: 10px;
+
+  padding: 11px 13px;
+
+  outline: none;
+
+  font-size: 14px;
+
+  color: #0f172a;
+
+  font-family: inherit;
+}
+
+.ward-form-group input {
+  height: 46px;
+}
+
+.ward-form-group textarea {
+  resize: vertical;
+
+  min-height: 90px;
+}
+
+.ward-form-group input:focus,
+.ward-form-group textarea:focus {
+  border-color: #16a34a;
+
+  box-shadow:
+    0 0 0 3px rgba(22, 163, 74, 0.08);
+}
+
+.ward-form-group input::placeholder,
+.ward-form-group textarea::placeholder {
+  color: #94a3b8;
+}
+
+
+/* ERROR */
+
+.ward-form-error {
+  margin-bottom: 18px;
+
+  padding: 11px 13px;
+
+  border-radius: 9px;
+
+  background: #fef2f2;
+
+  border: 1px solid #fecaca;
+
+  color: #dc2626;
+
+  font-size: 13px;
+}
+
+
+/* FOOTER */
+
+.ward-modal-footer {
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  padding-top: 6px;
+}
+
+.ward-cancel-btn,
+.ward-save-btn {
+  height: 44px;
+
+  padding: 0 18px;
+
+  border-radius: 9px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.ward-cancel-btn {
+  border: 1px solid #d9dee7;
+
+  background: #ffffff;
+
+  color: #475569;
+}
+
+.ward-cancel-btn:hover {
+  background: #f8fafc;
+}
+
+.ward-save-btn {
+  border: none;
+
+  background: #16a34a;
+
+  color: #ffffff;
+}
+
+.ward-save-btn:hover {
+  background: #15803d;
+}
+
+.ward-save-btn:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+  .add-ward-modal {
+    max-width: 100%;
+  }
+
+  .ward-modal-header,
+  .add-ward-modal form {
+    padding: 18px;
+  }
+
+  .ward-modal-footer {
+    flex-direction: column-reverse;
+  }
+
+  .ward-cancel-btn,
+  .ward-save-btn {
+    width: 100%;
+  }
+}

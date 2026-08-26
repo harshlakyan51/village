@@ -1,24 +1,42 @@
-const express = require('express');
+const express = require("express");
+
 const router = express.Router();
-const controller = require('../controllers/complaintController');
-const authMiddleware=require('../middleware/authMiddleware')
 
-//  CREATE
-router.post('/', controller.createComplaint);
+const {
+  createComplaint,
+  getAllComplaints,
+  getComplaintById,
+  updateComplaintStatus,
+  deleteComplaint,
+  getComplaintsByHousehold,
+} = require("../controllers/complaintController");
 
-//  READ ALL
-router.get('/', controller.getAllComplaints);
+const authAdmin = require(  "../middleware/authAdmin");
 
-//  Get complaints by household (specific FIRST)
-router.get('/household/:householdId', controller.getComplaintsByHousehold);
+const authMember = require(  "../middleware/authMember");
 
-//  GET ONE
-router.get('/:id', controller.getComplaintById);
 
-//  UPDATE STATUS
-router.patch('/:id/status', controller.updateComplaintStatus);
+// Create complaint (member or admin)
+router.post(  "/",  authMember,  createComplaint);
 
-//  DELETE
-router.delete('/:id', authMiddleware,controller.deleteComplaint);
+
+// Get all complaints (admin only)
+router.get(  "/",  authAdmin,  getAllComplaints);
+
+
+// Get complaints by household
+router.get(  "/household/:householdId",  authAdmin,  getComplaintsByHousehold);
+
+
+// Get single complaint
+router.get(  "/:id",  authAdmin,  getComplaintById);
+
+
+// Update complaint status
+router.patch(  "/:id/status",  authAdmin,  updateComplaintStatus);
+
+
+// Delete complaint
+router.delete(  "/:id",  authAdmin,  deleteComplaint);
 
 module.exports = router;

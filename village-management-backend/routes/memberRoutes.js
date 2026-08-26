@@ -1,4 +1,5 @@
-const express = require('express');
+const express = require("express");
+
 const router = express.Router();
 
 const {
@@ -7,25 +8,33 @@ const {
   deleteMember,
   getMembers,
   getMemberById,
-  getMembersByHousehold
-} = require('../controllers/memberController');
+  getMembersByHousehold,
+  getUnassignedMembers,
+  getMyFamily,
+} = require("../controllers/memberController");
 
-// ➕ Create
-router.post('/', createMember);
+const authAdmin = require("../middleware/authAdmin");
+const authMember = require("../middleware/authMember");
+// Create member
+router.post("/", authAdmin, createMember);
 
-// 📥 Get all
-router.get('/', getMembers);
+// Get all members
+router.get("/", authAdmin, getMembers);
 
-// 🏠 Get members of household (IMPORTANT: place before :id)
-router.get('/household/:householdId', getMembersByHousehold);
+// Get unassigned members
+router.get("/unassigned/list", authAdmin, getUnassignedMembers);
 
-// 🔍 Get one
-router.get('/:id', getMemberById);
+// Get members by household
+router.get("/household/:householdId", authAdmin, getMembersByHousehold);
 
-// ✏️ Update
-router.put('/:id', updateMember);
+router.get("/my-family", authMember, getMyFamily);
+// Get single member
+router.get("/:id", authAdmin, getMemberById);
 
-// ❌ Delete
-router.delete('/:id', deleteMember);
+// Update member
+router.put("/:id", authAdmin, updateMember);
+
+// Delete member
+router.delete("/:id", authAdmin, deleteMember);
 
 module.exports = router;

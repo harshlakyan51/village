@@ -1,0 +1,844 @@
+/* =========================================
+   WARDS LAYOUT
+========================================= */
+
+.wards-layout {
+  display: flex;
+
+  width: 100%;
+  min-height: 100vh;
+
+  background: #f8fafc;
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.wards-sidebar {
+  width: 250px;
+  min-width: 250px;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================
+   MAIN
+========================================= */
+
+.wards-main {
+  flex: 1;
+
+  min-width: 0;
+
+  padding: 30px;
+}
+
+
+/* =========================================
+   PAGE
+========================================= */
+
+.wards-page {
+  width: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 24px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.wards-page-header {
+  display: flex;
+
+  align-items: flex-start;
+
+  justify-content: space-between;
+}
+
+.wards-page-header h1 {
+  margin: 0;
+
+  font-size: 30px;
+
+  font-weight: 700;
+
+  color: #0f172a;
+}
+
+.wards-page-header p {
+  margin: 6px 0 0;
+
+  font-size: 15px;
+
+  color: #64748b;
+}
+
+
+/* =========================================
+   ADD WARD
+========================================= */
+
+.add-ward-btn {
+  height: 50px;
+
+  padding: 0 22px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #16a34a;
+
+  color: #ffffff;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.add-ward-btn:hover {
+  background: #15803d;
+}
+
+
+/* =========================================
+   SUMMARY CARDS
+========================================= */
+
+.ward-summary-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 20px;
+}
+
+.ward-summary-card {
+  background: #ffffff;
+
+  border-radius: 16px;
+
+  padding: 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 16px;
+
+  border: 1px solid #f1f5f9;
+
+  box-shadow:
+    0 6px 20px rgba(15, 23, 42, 0.05);
+}
+
+.ward-summary-icon {
+  width: 52px;
+  height: 52px;
+
+  min-width: 52px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 24px;
+}
+
+.ward-summary-card h2 {
+  margin: 0;
+
+  font-size: 25px;
+
+  font-weight: 700;
+
+  color: #0f172a;
+}
+
+.ward-summary-card p {
+  margin: 3px 0 0;
+
+  font-size: 14px;
+
+  color: #64748b;
+}
+
+
+/* TOTAL */
+
+.ward-summary-card.total
+.ward-summary-icon {
+  background: #eafbf1;
+
+  color: #16a34a;
+}
+
+
+/* HOUSEHOLDS */
+
+.ward-summary-card.households
+.ward-summary-icon {
+  background: #eef4ff;
+
+  color: #3b82f6;
+}
+
+
+/* POPULATION */
+
+.ward-summary-card.population
+.ward-summary-icon {
+  background: #f5edff;
+
+  color: #8b5cf6;
+}
+
+
+/* =========================================
+   TOOLBAR
+========================================= */
+
+.wards-toolbar {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+}
+
+.ward-search-box {
+  flex: 1;
+
+  height: 52px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 12px;
+
+  display: flex;
+
+  align-items: center;
+
+  padding: 0 16px;
+
+  box-sizing: border-box;
+}
+
+.ward-search-icon {
+  color: #94a3b8;
+
+  font-size: 19px;
+
+  margin-right: 10px;
+
+  flex-shrink: 0;
+}
+
+.ward-search-box input {
+  width: 100%;
+
+  height: 100%;
+
+  border: none;
+
+  outline: none;
+
+  background: transparent;
+
+  font-size: 14px;
+
+  color: #0f172a;
+}
+
+.ward-search-box input::placeholder {
+  color: #94a3b8;
+}
+
+.clear-ward-search {
+  height: 52px;
+
+  padding: 0 17px;
+
+  border: 1px solid #d9dee7;
+
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  color: #15803d;
+
+  font-size: 14px;
+
+  cursor: pointer;
+}
+
+.clear-ward-search:hover {
+  background: #f0fdf4;
+}
+
+
+/* =========================================
+   WARD LIST
+========================================= */
+
+.wards-list {
+  width: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+
+/* =========================================
+   WARD CARD
+========================================= */
+
+.ward-card {
+  width: 100%;
+
+  min-height: 120px;
+
+  padding: 20px 24px;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border: 1px solid #edf0f4;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 5px 18px rgba(15, 23, 42, 0.05);
+
+  display: flex;
+
+  align-items: center;
+
+  transition: 0.2s ease;
+
+  position: relative;
+}
+
+.ward-card:hover {
+  box-shadow:
+    0 8px 24px rgba(15, 23, 42, 0.08);
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================
+   WARD ICON
+========================================= */
+
+.ward-card-icon {
+  width: 62px;
+  height: 62px;
+
+  min-width: 62px;
+
+  border-radius: 50%;
+
+  background: #eafbf1;
+
+  border: 1px solid #d1fae5;
+
+  color: #16a34a;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 28px;
+
+  margin-right: 22px;
+}
+
+
+/* =========================================
+   MAIN INFO
+========================================= */
+
+.ward-main-info {
+  flex: 1;
+
+  min-width: 250px;
+}
+
+.ward-main-info h3 {
+  margin: 0 0 5px;
+
+  font-size: 20px;
+
+  font-weight: 700;
+
+  color: #0f172a;
+}
+
+.ward-code {
+  font-size: 13px;
+
+  font-weight: 600;
+
+  color: #15803d;
+
+  margin-bottom: 6px;
+}
+
+.ward-main-info p {
+  margin: 0;
+
+  font-size: 14px;
+
+  color: #64748b;
+
+  max-width: 450px;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+}
+
+
+/* =========================================
+   STATS
+========================================= */
+
+.ward-stat {
+  width: 140px;
+
+  min-width: 140px;
+
+  height: 55px;
+
+  padding-left: 25px;
+
+  border-left: 1px solid #e5e7eb;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+.ward-stat > svg {
+  color: #64748b;
+
+  font-size: 20px;
+}
+
+.ward-stat div {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.ward-stat strong {
+  font-size: 17px;
+
+  color: #0f172a;
+}
+
+.ward-stat span {
+  font-size: 12px;
+
+  color: #64748b;
+}
+
+
+/* =========================================
+   ACTION
+========================================= */
+
+.ward-action-container {
+  position: relative;
+
+  margin-left: 15px;
+}
+
+.ward-action-btn {
+  width: 38px;
+  height: 38px;
+
+  border: none;
+
+  background: transparent;
+
+  border-radius: 8px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  cursor: pointer;
+
+  color: #64748b;
+
+  font-size: 20px;
+}
+
+.ward-action-btn:hover {
+  background: #f1f5f9;
+
+  color: #334155;
+}
+
+
+/* =========================================
+   ACTION MENU
+========================================= */
+
+.ward-action-menu {
+  position: absolute;
+
+  top: 43px;
+
+  right: 0;
+
+  width: 150px;
+
+  padding: 5px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 10px;
+
+  box-shadow:
+    0 10px 25px rgba(15, 23, 42, 0.12);
+
+  z-index: 100;
+}
+
+.ward-action-menu button {
+  width: 100%;
+
+  padding: 10px 12px;
+
+  border: none;
+
+  background: transparent;
+
+  border-radius: 7px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  color: #334155;
+
+  font-size: 13px;
+
+  cursor: pointer;
+
+  text-align: left;
+}
+
+.ward-action-menu button:hover {
+  background: #f8fafc;
+}
+
+.ward-action-menu button svg {
+  font-size: 15px;
+}
+
+.ward-action-menu .delete-ward-action {
+  color: #dc2626;
+}
+
+.ward-action-menu
+.delete-ward-action:hover {
+  background: #fef2f2;
+}
+
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.wards-empty {
+  min-height: 300px;
+
+  padding: 30px;
+
+  background: #ffffff;
+
+  border: 1px solid #edf0f4;
+
+  border-radius: 16px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+}
+
+.wards-empty-icon {
+  width: 58px;
+  height: 58px;
+
+  margin-bottom: 14px;
+
+  border-radius: 50%;
+
+  background: #eafbf1;
+
+  color: #16a34a;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 25px;
+}
+
+.wards-empty-icon.error {
+  background: #fef2f2;
+
+  color: #dc2626;
+}
+
+.wards-empty h3 {
+  margin: 0 0 6px;
+
+  font-size: 18px;
+
+  color: #0f172a;
+}
+
+.wards-empty p {
+  margin: 0;
+
+  font-size: 14px;
+
+  color: #64748b;
+}
+
+
+/* =========================================
+   RETRY
+========================================= */
+
+.retry-ward-btn {
+  margin-top: 15px;
+
+  padding: 10px 18px;
+
+  border: none;
+
+  border-radius: 9px;
+
+  background: #16a34a;
+
+  color: #ffffff;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.retry-ward-btn:hover {
+  background: #15803d;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.wards-pagination {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  color: #64748b;
+
+  font-size: 14px;
+
+  padding-bottom: 10px;
+}
+
+.ward-filter-text {
+  color: #15803d;
+
+  font-weight: 500;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+  .ward-summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ward-stat {
+    width: 120px;
+
+    min-width: 120px;
+
+    padding-left: 18px;
+  }
+
+}
+
+
+@media (max-width: 850px) {
+
+  .wards-main {
+    padding: 20px;
+  }
+
+  .ward-card {
+    flex-wrap: wrap;
+
+    gap: 15px;
+  }
+
+  .ward-main-info {
+    min-width: 0;
+  }
+
+  .ward-stat {
+    border-left: none;
+
+    padding-left: 0;
+
+    width: 120px;
+
+    min-width: 120px;
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .wards-layout {
+    flex-direction: column;
+  }
+
+  .wards-sidebar {
+    width: 100%;
+
+    min-width: 100%;
+  }
+
+  .wards-main {
+    padding: 15px;
+  }
+
+  .wards-page-header {
+    flex-direction: column;
+
+    gap: 15px;
+  }
+
+  .add-ward-btn {
+    width: 100%;
+  }
+
+  .ward-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wards-toolbar {
+    flex-direction: column;
+
+    align-items: stretch;
+  }
+
+  .ward-search-box,
+  .clear-ward-search {
+    width: 100%;
+  }
+
+  .ward-card {
+    align-items: flex-start;
+
+    padding: 18px;
+  }
+
+  .ward-card-icon {
+    width: 54px;
+    height: 54px;
+
+    min-width: 54px;
+
+    font-size: 24px;
+
+    margin-right: 0;
+  }
+
+  .ward-main-info {
+    width: calc(100% - 68px);
+
+    flex: none;
+  }
+
+  .ward-stat {
+    width: 50%;
+
+    min-width: 0;
+
+    height: auto;
+  }
+
+  .wards-pagination {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 8px;
+  }
+
+}

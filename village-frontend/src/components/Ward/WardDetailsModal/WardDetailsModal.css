@@ -1,0 +1,304 @@
+.ward-details-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(15, 23, 42, 0.45);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  z-index: 1000;
+}
+
+.ward-details-modal {
+  width: 100%;
+  max-width: 500px;
+
+  background: #ffffff;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 20px 50px rgba(15, 23, 42, 0.18);
+
+  overflow: hidden;
+}
+
+
+/* HEADER */
+
+.ward-details-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  padding: 22px 24px;
+
+  border-bottom: 1px solid #edf0f4;
+}
+
+.ward-details-header h2 {
+  margin: 0;
+
+  font-size: 21px;
+
+  color: #0f172a;
+}
+
+.ward-details-header p {
+  margin: 5px 0 0;
+
+  font-size: 14px;
+
+  color: #64748b;
+}
+
+.ward-details-close {
+  width: 36px;
+  height: 36px;
+
+  border: none;
+
+  background: transparent;
+
+  border-radius: 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #64748b;
+
+  font-size: 20px;
+
+  cursor: pointer;
+}
+
+.ward-details-close:hover {
+  background: #f1f5f9;
+}
+
+
+/* CONTENT */
+
+.ward-details-content {
+  padding: 24px;
+}
+
+
+/* WARD INFO */
+
+.ward-details-info {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  margin-bottom: 24px;
+}
+
+.ward-details-icon {
+  width: 56px;
+  height: 56px;
+
+  border-radius: 50%;
+
+  background: #eafbf1;
+
+  color: #16a34a;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 25px;
+}
+
+.ward-details-info h3 {
+  margin: 0 0 5px;
+
+  font-size: 21px;
+
+  color: #0f172a;
+}
+
+.ward-details-info span {
+  font-size: 14px;
+
+  color: #64748b;
+}
+
+
+/* DESCRIPTION */
+
+.ward-details-description {
+  padding: 16px;
+
+  background: #f8fafc;
+
+  border-radius: 10px;
+
+  margin-bottom: 20px;
+}
+
+.ward-details-description label {
+  display: block;
+
+  margin-bottom: 6px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  color: #475569;
+}
+
+.ward-details-description p {
+  margin: 0;
+
+  font-size: 14px;
+
+  color: #64748b;
+
+  line-height: 1.5;
+}
+
+
+/* STATS */
+
+.ward-details-stats {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 14px;
+}
+
+.ward-details-stat {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 16px;
+
+  border: 1px solid #edf0f4;
+
+  border-radius: 12px;
+}
+
+.ward-details-stat-icon {
+  width: 40px;
+  height: 40px;
+
+  border-radius: 10px;
+
+  background: #f1f5f9;
+
+  color: #475569;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 19px;
+}
+
+.ward-details-stat strong {
+  display: block;
+
+  font-size: 20px;
+
+  color: #0f172a;
+}
+
+.ward-details-stat span {
+  display: block;
+
+  margin-top: 2px;
+
+  font-size: 13px;
+
+  color: #64748b;
+}
+
+
+/* LOADING / ERROR */
+
+.ward-details-loading,
+.ward-details-error {
+  padding: 30px;
+
+  text-align: center;
+
+  font-size: 14px;
+
+  color: #64748b;
+}
+
+.ward-details-error {
+  color: #dc2626;
+}
+
+
+/* FOOTER */
+
+.ward-details-footer {
+  display: flex;
+
+  justify-content: flex-end;
+
+  padding: 16px 24px;
+
+  border-top: 1px solid #edf0f4;
+}
+
+.ward-details-close-btn {
+  height: 42px;
+
+  padding: 0 18px;
+
+  border: 1px solid #d9dee7;
+
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #475569;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.ward-details-close-btn:hover {
+  background: #f8fafc;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+  .ward-details-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .ward-details-header,
+  .ward-details-content {
+    padding: 18px;
+  }
+
+  .ward-details-footer {
+    padding: 14px 18px;
+  }
+
+  .ward-details-close-btn {
+    width: 100%;
+  }
+}

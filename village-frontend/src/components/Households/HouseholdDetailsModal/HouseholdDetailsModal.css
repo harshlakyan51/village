@@ -1,0 +1,336 @@
+.household-details-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(15, 23, 42, 0.45);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 1000;
+}
+
+.household-details-modal {
+  width: 650px;
+  max-width: calc(100vw - 30px);
+  max-height: 90vh;
+
+  overflow-y: auto;
+
+  background: #ffffff;
+
+  border-radius: 18px;
+
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.2);
+}
+
+
+/* HEADER */
+
+.household-details-header {
+  padding: 24px 28px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.household-details-header h2 {
+  margin: 0;
+
+  font-size: 24px;
+  color: #0f172a;
+}
+
+.household-details-header p {
+  margin: 5px 0 0;
+
+  font-size: 14px;
+  color: #64748b;
+}
+
+.household-details-close {
+  width: 36px;
+  height: 36px;
+
+  border: none;
+  background: transparent;
+
+  color: #64748b;
+
+  font-size: 21px;
+
+  cursor: pointer;
+}
+
+.household-details-close:hover {
+  background: #f1f5f9;
+
+  border-radius: 8px;
+}
+
+
+/* PROFILE */
+
+.household-details-profile {
+  padding: 24px 28px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+
+  background: #f8fafc;
+}
+
+.household-details-icon {
+  width: 64px;
+  height: 64px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #eafbf1;
+
+  color: #16a34a;
+
+  font-size: 29px;
+}
+
+.household-details-profile h3 {
+  margin: 0 0 8px;
+
+  font-size: 22px;
+  color: #0f172a;
+}
+
+.household-details-status {
+  display: inline-block;
+
+  padding: 5px 12px;
+
+  border-radius: 999px;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.household-details-status.active {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.household-details-status.inactive {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.household-details-status.migrated {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+
+/* DETAILS */
+
+.household-details-grid {
+  padding: 26px 28px;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 24px 40px;
+}
+
+.household-detail-item {
+  display: flex;
+  flex-direction: column;
+
+  gap: 7px;
+}
+
+.household-detail-item > span {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.household-detail-item strong {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  font-size: 15px;
+  font-weight: 500;
+
+  color: #334155;
+}
+
+.household-detail-item svg {
+  color: #64748b;
+}
+
+
+/* MEMBERS */
+
+.household-members-section {
+  padding: 22px 28px;
+
+  border-top: 1px solid #e5e7eb;
+}
+
+.household-members-title {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  margin-bottom: 15px;
+}
+
+.household-members-title svg {
+  color: #16a34a;
+}
+
+.household-members-title h3 {
+  margin: 0;
+
+  font-size: 16px;
+  color: #0f172a;
+}
+
+.household-member-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.household-member-item {
+  padding: 10px 12px;
+
+  background: #f8fafc;
+
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+}
+
+.member-avatar {
+  width: 36px;
+  height: 36px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #eafbf1;
+
+  color: #15803d;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.household-member-item > div:nth-child(2) {
+  display: flex;
+  flex-direction: column;
+
+  gap: 2px;
+
+  flex: 1;
+}
+
+.household-member-item strong {
+  font-size: 14px;
+  color: #334155;
+}
+
+.household-member-item span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.household-head-badge {
+  padding: 5px 9px;
+
+  border-radius: 999px;
+
+  background: #dcfce7;
+
+  color: #15803d !important;
+
+  font-size: 11px !important;
+  font-weight: 600;
+}
+
+.no-household-members {
+  margin: 0;
+
+  font-size: 14px;
+
+  color: #94a3b8;
+}
+
+
+/* FOOTER */
+
+.household-details-footer {
+  padding: 16px 28px;
+
+  border-top: 1px solid #e5e7eb;
+
+  display: flex;
+  justify-content: flex-end;
+}
+
+.household-details-close-btn {
+  padding: 10px 20px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #334155;
+
+  font-size: 14px;
+
+  cursor: pointer;
+}
+
+.household-details-close-btn:hover {
+  background: #f8fafc;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .household-details-grid {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+  }
+
+  .household-details-header,
+  .household-details-profile,
+  .household-details-grid,
+  .household-members-section {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}

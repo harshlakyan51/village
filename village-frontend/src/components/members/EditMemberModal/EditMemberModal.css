@@ -1,0 +1,353 @@
+/* ============================= */
+/* OVERLAY */
+/* ============================= */
+
+.edit-member-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(15, 23, 42, 0.45);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  z-index: 2000;
+}
+
+
+/* ============================= */
+/* MODAL */
+/* ============================= */
+
+.edit-member-modal {
+  width: 620px;
+  max-width: 100%;
+
+  background: #ffffff;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.18);
+
+  animation: editMemberPopup 0.2s ease;
+}
+
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+.edit-member-header {
+  padding: 24px 28px;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #edf0f4;
+}
+
+.edit-member-header h2 {
+  margin: 0;
+
+  color: #0f172a;
+
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.edit-member-header p {
+  margin: 5px 0 0;
+
+  color: #64748b;
+
+  font-size: 14px;
+}
+
+.edit-member-close {
+  width: 34px;
+  height: 34px;
+
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  border-radius: 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #64748b;
+
+  font-size: 25px;
+
+  line-height: 1;
+
+  cursor: pointer;
+}
+
+.edit-member-close:hover {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+
+/* ============================= */
+/* BODY */
+/* ============================= */
+
+.edit-member-body {
+  padding: 26px 28px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+
+/* ============================= */
+/* FORM ROW */
+/* ============================= */
+
+.edit-form-row {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 16px;
+}
+
+
+/* ============================= */
+/* FORM GROUP */
+/* ============================= */
+
+.edit-form-group {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 7px;
+}
+
+.edit-form-group label {
+  color: #334155;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+.edit-form-group label span {
+  color: #dc2626;
+}
+
+.edit-form-group input,
+.edit-form-group select {
+  width: 100%;
+
+  height: 44px;
+
+  box-sizing: border-box;
+
+  padding: 0 13px;
+
+  border: 1px solid #d9dee7;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #334155;
+
+  font-size: 14px;
+
+  outline: none;
+
+  transition: 0.2s ease;
+}
+
+.edit-form-group input::placeholder {
+  color: #94a3b8;
+}
+
+.edit-form-group input:focus,
+.edit-form-group select:focus {
+  border-color: #16a34a;
+
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.08);
+}
+
+
+/* ============================= */
+/* READ ONLY INFORMATION */
+/* ============================= */
+
+.edit-member-info {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 14px;
+
+  padding: 15px;
+
+  background: #f8fafc;
+
+  border: 1px solid #edf0f4;
+
+  border-radius: 12px;
+}
+
+.edit-member-info > div {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+.edit-member-info span {
+  color: #94a3b8;
+
+  font-size: 12px;
+}
+
+.edit-member-info strong {
+  color: #475569;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+
+.edit-member-footer {
+  padding: 17px 28px;
+
+  border-top: 1px solid #edf0f4;
+
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 10px;
+}
+
+
+/* CANCEL */
+
+.edit-cancel-btn {
+  height: 42px;
+
+  padding: 0 18px;
+
+  border: 1px solid #d9dee7;
+
+  background: #ffffff;
+
+  border-radius: 9px;
+
+  color: #475569;
+
+  font-size: 14px;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.edit-cancel-btn:hover {
+  background: #f8fafc;
+}
+
+
+/* SAVE */
+
+.edit-save-btn {
+  height: 42px;
+
+  padding: 0 20px;
+
+  border: none;
+
+  background: #16a34a;
+
+  border-radius: 9px;
+
+  color: #ffffff;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.edit-save-btn:hover {
+  background: #15803d;
+}
+
+.edit-save-btn:disabled,
+.edit-cancel-btn:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* ============================= */
+/* ANIMATION */
+/* ============================= */
+
+@keyframes editMemberPopup {
+  from {
+    opacity: 0;
+
+    transform: scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: scale(1);
+  }
+}
+
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 600px) {
+  .edit-member-modal {
+    width: 100%;
+  }
+
+  .edit-member-header,
+  .edit-member-body,
+  .edit-member-footer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .edit-form-row,
+  .edit-member-info {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,59 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 28px 32px;
+
+  background: #F8FAFC;
+}
+
+.header-left h1 {
+  margin: 0;
+
+  font-size: 42px;
+  font-weight: 700;
+
+  color: #0F172A;
+}
+
+.header-left p {
+  margin-top: 8px;
+
+  font-size: 18px;
+
+  color: #64748B;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.date-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  background: #FFFFFF;
+
+  border: 1px solid #E5E7EB;
+
+  border-radius: 16px;
+
+  padding: 14px 22px;
+
+  box-shadow: 0 4px 18px rgba(15,23,42,.05);
+}
+
+.calendar-icon {
+  font-size: 22px;
+  color: #475569;
+}
+
+.date-card span {
+  font-size: 16px;
+  font-weight: 500;
+  color: #334155;
+}
